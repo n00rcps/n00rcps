@@ -8,10 +8,8 @@
 ![Field](https://img.shields.io/badge/Field-Autonomous%20Security%20Intelligence-purple)
 [![Website](https://img.shields.io/badge/Website-Visit-blue)](https://n00rcps.github.io/)
 
-🌐 [Website](https://n00rcps.github.io/) ·  
-📚 [Google Scholar](https://scholar.google.com.pk/citations?user=F5u_Z5MAAAAJ) ·  
-🆔 [ORCID](https://orcid.org/0000-0002-2557-6845) ·  
-💼 [LinkedIn](https://www.linkedin.com/in/r4ssh1d)
+🌐 [Website](https://n00rcps.github.io/)
+💼 [LinkedIn](https://www.linkedin.com/in/noor-alhmedat-9b3777202/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BwRiD9O62QWavM13WO4JnvA%3D%3D)
 
 ---
 
@@ -70,7 +68,9 @@ to enable **real-time reasoning over complex cyber threats**.
 - 📂 Dataset: Spambase  
 - 📍 Journal: *IJECI*  
 
+💻 https://github.com/n00rcps/email_spam_detection
 🔗 https://doi.org/10.54692/ijeci.2025.0902/252
+
 
 ---
 
